@@ -1,0 +1,14 @@
+/src/**/[Bb]in/
+/src/**/[Oo]bj/
+/tests/**/[Bb]in/
+/tests/**/[Oo]bj/
+/TestResults/
+/tests/**/TestResults/
+/coverage/
+/tests/**/coverage/
+/*.coverage
+/tests/**/*.coverage
+/*.coveragexml
+/tests/**/*.coveragexml
+/*.trx
+/tests/**/*.trx
